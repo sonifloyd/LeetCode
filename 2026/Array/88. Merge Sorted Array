@@ -61,6 +61,14 @@ class Solution {
         }
     }
 }
+Pointer	Meaning	Initial value
+i	Last actual element of nums1	2
+j	Last element of nums2	2
+k	Last position of nums1	5
+
+Why start from the end?
+
+Because nums1 already contains useful elements at the beginning. If we start from the beginning, we might overwrite them.
 Complexity of optimal solution
 - Time complexity: \(O(m+n)\) because each element is processed at most once.
 - Space complexity: \(O(1)\) because we modify nums1 directly without creating another array.
